@@ -2,6 +2,10 @@
 /dist
 /node_modules
 
+# C++ build artifacts
+/src/cpp/build/
+/src/cpp/.cache/
+
 # Replaced with `bun.lock`
 /package-lock.json
 
